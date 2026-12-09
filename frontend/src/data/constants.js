@@ -1,5 +1,5 @@
-const SERVER_PORT = 8080;
-export const BASE_API_URL = `http://localhost:${SERVER_PORT}/api`;
+const configuredApiUrl = process.env.REACT_APP_API_URL || "http://localhost:8080/api";
+export const BASE_API_URL = configuredApiUrl.replace(/\/+$/, "");
 export const ENDPOINTS = {
   STOCKS: "/stocks",
   PORTFOLIO: "/portfolio",

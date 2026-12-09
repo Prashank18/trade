@@ -50,6 +50,12 @@ Before running the application, ensure that the following software is installed 
 6. Run the React.js frontend: `npm start`
 7. Access the application at `http://localhost:3000` in your web browser.
 
+## Deployment
+
+The React frontend and Spring Boot backend must both be deployed. In Vercel, set the frontend root directory to `frontend` and add the environment variable `REACT_APP_API_URL` with the public HTTPS backend URL ending in `/api` (for example, `https://your-backend.example.com/api`), then redeploy.
+
+On the backend host, set `APP_CORS_ALLOWED_ORIGINS` to the exact frontend origin, such as `https://trade-one-kappa.vercel.app`. For local development, the frontend defaults to `http://localhost:8080/api` and the backend allows `http://localhost:3000`.
+
 ## Contributors
 
 - [Nikola Grujic](https://github.com/nikolatechie)

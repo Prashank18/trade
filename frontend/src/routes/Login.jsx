@@ -38,7 +38,7 @@ export default function LoginPage() {
       })
       .catch((err) => {
         console.log(err);
-        alert("Unexpected error occurred!");
+        alert("Unable to reach the server. Check that the backend is deployed and REACT_APP_API_URL points to it.");
       });
   };
 
