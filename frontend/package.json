@@ -13,7 +13,6 @@
     "@testing-library/react": "11.2.0",
     "@testing-library/user-event": "^13.5.0",
     "caniuse-lite": "^1.0.30001581",
-    "fsevents": "^2.3.2",
     "localforage": "^1.10.0",
     "match-sorter": "^6.3.1",
     "react": "17.0.2",
